@@ -29,10 +29,18 @@ The result after reduction is:
 When D visits B's profile, we can quickly look up (B D) and see that they have three friends in common, (A C E).
 
 
+Working:
+The main aim is to find the mutual friends in Facebook between two friends.
+
+The input we have taken in such a way that we assumed there are 5 friends (A,B,C,D,E) and the connection between them.
+
 Input:
 ![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB1/documentation/Screenshot%20(13).png)
 
+
 Mapper Code:
+
+First thing we do is, iterate over the friend list, creating key value pairs with the user. Here the key will be the friend and the value will be the friends of friend in the key.
 ![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB1/documentation/Screenshot%20(11).png)
 
 
@@ -40,10 +48,17 @@ Mapper Code:
 
 
 Reducer Code:
+Now we read those key value pairs into an array and then reduce them by key comparing with the other friends.
 ![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB1/documentation/Screenshot%20(10).png)
 
 
 ![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB1/documentation/Screenshot%20(8).png)
 
+Main Function:
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB1/documentation/Screenshot%20(7).png)
 
 Output:
+
+Now, we can see the mutual friends output.
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB1/documentation/Screenshot%20(15).png)
