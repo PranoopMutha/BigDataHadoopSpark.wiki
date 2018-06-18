@@ -62,3 +62,23 @@ Now we read those key value pairs into an array and then reduce them by key comp
 
 Now, we can see the mutual friends output.
 ![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB1/documentation/Screenshot%20(15).png)
+
+
+
+<hr>
+<hr>
+<hr>
+
+
+2.Use Case Based No SQL Comparison
+
+Cassandra.
+a)Consider one of the use case and use a simple dataset. Describe the use case considered based on your assumptions, report the dataset, its fields, datatype etc.
+b)Use HBase to implement a Solution for the use case. Report at least 3 queries, their input and output. The query’s relevance towards solving the use case is important. 
+c)Use Cassandrato implement a Solution for the use case. Report at least 3 queries, their input and output. The query’s relevance towards solving the use case is important.
+d)Compare Cassandraand HBase for your use case. Present a table with comparison of your use case being implemented in bothNO SQL Systems.
+
+
+
+
+
