@@ -33,5 +33,3 @@ Created 5 tables for the below cases
 ### Step 2 - Create Table:
 
 
-
-
