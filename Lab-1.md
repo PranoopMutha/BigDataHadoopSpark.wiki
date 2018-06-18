@@ -74,6 +74,8 @@ Now, we can see the mutual friends output.
 
 Cassandra.
 a)Consider one of the use case and use a simple dataset. Describe the use case considered based on your assumptions, report the dataset, its fields, datatype etc.
+
+
 b)Use HBase to implement a Solution for the use case. Report at least 3 queries, their input and output. The query’s relevance towards solving the use case is important. 
 c)Use Cassandrato implement a Solution for the use case. Report at least 3 queries, their input and output. The query’s relevance towards solving the use case is important.
 d)Compare Cassandraand HBase for your use case. Present a table with comparison of your use case being implemented in bothNO SQL Systems.
