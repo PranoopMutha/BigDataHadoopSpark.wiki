@@ -17,11 +17,11 @@ Introduction of HBase, a Column Based No SQL Tool.
 
 Created 5 tables for the below cases
 
-a. Use Case 1: Locations
-b. Use Case 2: Student Courses
-c.	Use Case 3: User –Action
-d.	Use Case 4: User –Friends
-e.	Use Case 5: Access Log
+1. a. Use Case 1: Locations
+1. b. Use Case 2: Student Courses
+1. c. Use Case 3: User –Action
+1. d. Use Case 4: User –Friends
+1. e. Use Case 5: Access Log
 
 
 ### Steps
