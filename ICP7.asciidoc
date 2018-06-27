@@ -1,1 +1,9 @@
-hiii
+<center>CS5542 - Big Data Apps and Analytics Lesson</center>
+
+Team 8:
+Pranoop Mutha, 14
+Lozier, Walter, 8
+
+<p>Lesson Title: Solr & LuceneLesson </p>
+<p>Description: Parallel Indexing : Solr and Lucene</p>
+<p>Lesson Overview: Solr is highly reliable, scalable and fault tolerant, providing distributed indexing, replication and load-balanced querying, automated failover and recovery, centralized configuration and more. Solr powers the search and navigation features of many of the world's largest internet sites.</p>
