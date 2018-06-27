@@ -6,7 +6,7 @@ Pranoop Mutha, 14
 Lozier, Walter, 8
 </p>
 
-<p>Lesson Title: Solr & LuceneLesson </p>
+<p>Lesson Title: Solr & LuceneLesson</p>
 
 <p>Description: Parallel Indexing : Solr and Lucene</p>
 
