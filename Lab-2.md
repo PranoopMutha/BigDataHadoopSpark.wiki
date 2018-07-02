@@ -1,9 +1,9 @@
                                       <h3>Lab Assignment 2</h3>
-Team Members:
+**Team Members:**
 
-Team - 8
-Pranoop Mutha, nmgfg@mail.umkc.edu,14
-Lozier Walter, ,8 
+* Team - 8
+* Pranoop Mutha, nmgfg@mail.umkc.edu,14
+* Lozier Walter, ,8 
 
 <hr>
 
