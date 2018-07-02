@@ -36,3 +36,62 @@ The below each question will follow different approaches to solve. Coding is don
 * vii. Evaluation and Discussion - It is hard for me to truly evaluate the performance of Hive since it is necessary for me to run Hive through a virtual machine, which has severe performance impacts. For the medium sized data sets I worked on in this lab, the performance was not very good compared to SQL queries. Perhaps with much larger data sets the performance differences would become more apparent.
 * viii. Conclusions - Hive is a powerful tool for analyzing very large data sets while keeping the familiar syntax and operation of SQL. Sub-queries were more difficult for me in Hive than I was used to in SQL, but joins are still very simple.
 
+**ScreenShots:**
+
+**Query 1:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/query1.JPG)
+
+**Result1:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/results1.JPG)
+
+**Query 2:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/query2.JPG)
+
+**Results 2:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/results2.JPG)
+
+
+**Query 3:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/query3.JPG)
+
+**Results 3:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/results3.JPG)
+
+**Query 4:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/query4.JPG)
+
+**Result 4:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/results4.JPG)
+
+**Query 5:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/query5.JPG)
+
+**Results 5:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/results5.JPG)
+
+
+**Query 6**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/query6.JPG)
+
+**Results 6:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/results6.JPG)
+
+**Query 7:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/query7.JPG)
+
+**Result 7:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/results7.JPG)
