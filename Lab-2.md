@@ -36,7 +36,10 @@ The below each question will follow different approaches to solve. Coding is don
 * vii. Evaluation and Discussion - It is hard for me to truly evaluate the performance of Hive since it is necessary for me to run Hive through a virtual machine, which has severe performance impacts. For the medium sized data sets I worked on in this lab, the performance was not very good compared to SQL queries. Perhaps with much larger data sets the performance differences would become more apparent.
 * viii. Conclusions - Hive is a powerful tool for analyzing very large data sets while keeping the familiar syntax and operation of SQL. Sub-queries were more difficult for me in Hive than I was used to in SQL, but joins are still very simple.
 
+
 **ScreenShots:**
+
+<p>On the whole, we have used some built in functions, some nested queries using JOIN, count(), sum() etc.</p>
 
 **Query 1:**
 
@@ -95,3 +98,88 @@ The below each question will follow different approaches to solve. Coding is don
 **Result 7:**
 
 ![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/results7.JPG)
+
+**Query and Result 8:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/query_results8.JPG)
+
+
+**Query 9 and Result 9:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/Q1_nestedquery1.PNG)
+
+
+**Query 10:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/query10.JPG)
+
+
+**Result 10:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/part1/resul10.JPG)
+
+
+                                                   ### SOLR
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/ques%202.JPG)
+
+**Queries implemented::**
+<p>Below are the queries that has been implemented on the data sets SuperHeros and episodes.</p>
+
+* The table creation has been done in to the Solr Admin.
+* And the data has been loaded in to the Solr for performing the respective queries
+* Built in functions and nested queries
+
+
+**WorkFlow:**
+
+**1. Creating Collection, Instance Directory and loading Collection:**
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/Lab2/commands%20for%20collection.JPG)
+
+**2. Loading Data**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/Lab2/solr%20loading%20data.JPG)
+
+Once we load the data, we start querying:
+
+**Query 1:**
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/Lab2/publisher%20different.JPG)
+
+**Query 2:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/Lab2/proximity%20search.JPG)
+
+**Query 3:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/Lab2/pattern%20recognition.JPG)
+
+**Query 4:**
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/Lab2/name%20has%20mister.JPG)
+
+**Query 5:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/Lab2/marvel%20publishers%20based%20on%20alignment.JPG)
+
+**Query 6:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/Lab2/height%20and%20sort.JPG)
+
+**Query 7:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/Lab2/gender%20in%20DC%20comics.JPG)
+
+**Query 8:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/Lab2/different%20publishers%20-%20facet.JPG)
+
+
+**Query 9:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/Lab2/boost%20queries.JPG)
+
+
+**Query 10:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB2/documentation/Lab2/Q2_q6.PNG)
+
+
