@@ -8,10 +8,16 @@ There are 2 main tasks in this assignment.
 
 ![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB3/documentation/ques%201.JPG)
 
+**USE CASE:**
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB3/PART1/Documentation/use%20case.JPG)
+
 **Source Code:**
+
 ![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB3/PART1/Documentation/Code.png)
 
 **Output:**
+
 ![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB3/PART1/Documentation/Output.JPG)
 
 
@@ -22,13 +28,13 @@ There are 2 main tasks in this assignment.
 **Procedure:**
 There are 2 ways of doing here.One way is through data frames and other way is in RDD's. We have done a few using either of them. Lets compare them.
 
-In data frames:
+**In data frames:**
 1. We create a spark session and then load csv/json file by creating data frame directly.
 2. Now, we can query directly on the data frame itself or we can create a template view as a table and then query on it.
 3. We can join two different tables, UNION different tables for querying.
 4. We can use inbuilt functions also such as AVG(),SUM(),COUNT() etc.
 
-In RDD's
+**In RDD's:**
 1. We create a spark session and then load text file.
 2. Next, we map columns to the the column names with different Struct type, which is the main step in this process.
 3. Then from that we can either query on schema or create template view and query on them.
@@ -106,9 +112,11 @@ I tried to find the teams and the years they won using **collect_set** function
 ![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB3/documentation/differences.JPG)
 
 
-Conclusion:
+**Conclusion:**
 As stated the above workflow with certain set of parameters is followed in solving the execution by implementing the core and basic concepts of Apache Spark.
 
 [Source Code Link](https://github.com/PranoopMutha/BigDataHadoopSpark/tree/master/Lab%20Assignment/LAB3)
+
 [Documentation Link](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB3/Lab%203%20new.pdf)
+
 [Video Link](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB3/Lab%203%20new.pdf)
