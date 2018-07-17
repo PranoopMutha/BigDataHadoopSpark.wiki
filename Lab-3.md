@@ -1,4 +1,4 @@
-                                               ### Lab Assignment 3
+                                               **Lab Assignment 3**
 
 There are 2 main tasks in this assignment. 
 1.  Implement Finding Facebook common friends using MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark.
