@@ -119,4 +119,4 @@ As stated the above workflow with certain set of parameters is followed in solvi
 
 [Documentation Link](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB3/Lab%203%20new.pdf)
 
-[Video Link](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB3/Lab%203%20new.pdf)
+[Video Link](https://youtu.be/y0li_s2F4rc)
