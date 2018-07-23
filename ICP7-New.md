@@ -59,3 +59,38 @@ This query is a fuzzy logic search which is a kind of checking similarity betwee
 
 **Books Data Set:**
 
+**Query 1:**
+
+This query fetches the results based on the field "Author" = "George R.R. Martin"
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/ICP/ICP7/documentation/Books/select%20author.JPG)
+
+
+**Query 2:**
+
+This query fetches the results based on the particular author and price range.
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/ICP/ICP7/documentation/Books/author%20and%20price%20range.JPG)
+
+
+**Query 3:**
+
+This query mainly fetches the books starting from a price range which is higher to lower. Here we are using a "desc" for sorting. 
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/ICP/ICP7/documentation/Books/price%20desc.JPG)
+
+
+**Query 4 (Bonus):**
+
+Here, we have used a facet on the "genre" field which is similar to the "GROUP BY" operation.
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/ICP/ICP7/documentation/Books/facet%20-%20genre_s.JPG)
+
+
+**Query 5 (Bonus):**
+
+This query is a pattern recognition logic where I used to find a word "Game" in the name column.
+
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/ICP/ICP7/documentation/Books/regex%20and%20bonus.JPG)
+
+
