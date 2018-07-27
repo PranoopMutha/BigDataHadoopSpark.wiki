@@ -131,7 +131,7 @@ The data consists of all tweets submitted to twitter that occur while the progra
 
 **Word Count:**
 
-![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB4/part2/DOCUMENTATION/word count.JPG)
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB4/part2/DOCUMENTATION/word%20count.JPG)
 
 
 **Evaluation:**
