@@ -40,6 +40,7 @@ Decision trees and their ensembles are popular methods for the machine learning 
 The decision tree is a greedy algorithm that performs a recursive binary partitioning of the feature space. The tree predicts the same label for each bottommost (leaf) partition. Each partition is chosen greedily by selecting the best split from a set of possible splits, in order to maximize the information gain at a tree node.
 
 **Decision Tree Code:**
+
 We create a vector assembler on input data columns "label (Height)" and "Distance" and use the DecisionTreeClassifier on indexedlabel and indexed features
 
 ![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB4/part1/documentation/dt%20code.JPG)
@@ -61,6 +62,7 @@ Naive Bayes is a simple multiclass classification algorithm with the assumption 
 "spark.mllib" supports multinomial naive Bayes and Bernoulli naive Bayes. These models are typically used for document classification. Within that context, each observation is a document and each feature represents a term whose value is the frequency of the term (in multinomial naive Bayes) or a zero or one indicating whether the term was found in the document (in Bernoulli naive Bayes). Feature values must be nonnegative. The model type is selected with an optional parameter “multinomial” or “bernoulli” with “multinomial” as the default. Additive smoothing can be used by setting the parameter λ (default to 1.0). For document classification, the input feature vectors are usually sparse, and sparse vectors should be supplied as input to take advantage of sparsity. Since the training data is only used once, it is not necessary to cache it.
 
 **Naive Bayes Code:**
+
 NaiveBayes implements multinomial naive Bayes. It takes an RDD of LabeledPoint and an optionally smoothing parameter lambda as input, and output a NaiveBayesModel, which can be used for evaluation and prediction.
 
 ![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB4/part1/documentation/nb%20code.JPG)
@@ -78,13 +80,21 @@ Random forests are ensembles of decision trees. Random forests are one of the mo
 spark.mllib supports random forests for binary and multiclass classification and for regression, using both continuous and categorical features. spark.mllib implements random forests using the existing decision tree implementation. Please see the decision tree guide for more information on trees.
 
 **Random Forest Code:**
-We create a vector assembler on input data columns "label (Height)" and "Distance" and use the DecisionTreeClassifier on indexedlabel and indexed features
+The first two parameters we mention are the most important, and tuning them can often improve performance:
+
+**numTrees: Number of trees in the forest.**
+Increasing the number of trees will decrease the variance in predictions, improving the model’s test-time accuracy.
+Training time increases roughly linearly in the number of trees.
+
+**maxDepth: Maximum depth of each tree in the forest.**
+Increasing the depth makes the model more expressive and powerful. However, deep trees take longer to train and are also more prone to overfitting.
+In general, it is acceptable to train deeper trees when using random forests than when using a single decision tree. One tree is more likely to overfit than a random forest (because of the variance reduction from averaging multiple trees in the forest).
 
 ![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB4/part1/documentation/rf%20code.JPG)
 
 **Random Forest Confusion Matrix:**
 
-![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB4/part1/documentation/RF%20params.png)
+![](https://github.com/PranoopMutha/BigDataHadoopSpark/blob/master/Lab%20Assignment/LAB4/part1/documentation/RF%20Params.png)
 
 
 **Random Forest Results:**
