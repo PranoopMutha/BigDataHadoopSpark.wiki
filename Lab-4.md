@@ -13,6 +13,8 @@
 
 **Source Code:** [Spark Classification](https://github.com/PranoopMutha/BigDataHadoopSpark/tree/master/Lab%20Assignment/LAB4/part1/source)
 
+[Video Link](https://youtu.be/9KX8o8nDf4Q)
+
 **Introduction:**
 
 MLlib is Spark’s machine learning (ML) library. Its goal is to make practical machine learning scalable and easy. At a high level, it provides tools such as:
